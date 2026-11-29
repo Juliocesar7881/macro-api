@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-29T14:45:05.303Z",
+  "lastUpdate": "2026-11-29T22:21:22.795Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
@@ -279,10 +279,10 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "104.01",
-        "rawValue": 104.01000213623047,
-        "change": 0.33,
-        "prevClose": 103.66999816894531
+        "value": "104.04",
+        "rawValue": 104.03500366210938,
+        "change": 0.02,
+        "prevClose": 104.01000213623047
       },
       {
         "name": "EUR/USD",
@@ -291,10 +291,10 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0972",
-        "rawValue": 1.0972130298614502,
-        "change": 0.02,
-        "prevClose": 1.097008466720581
+        "value": "1.0945",
+        "rawValue": 1.0944511890411377,
+        "change": -0.25,
+        "prevClose": 1.0972130298614502
       },
       {
         "name": "VIX",
