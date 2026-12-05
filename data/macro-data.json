@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-05T05:31:25.792Z",
+  "lastUpdate": "2026-12-05T14:54:15.534Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
@@ -388,7 +388,7 @@
         "symbol": "%5ETNX",
         "category": "bonds",
         "value": "5.022%",
-        "rawValue": 5.022000312805176,
+        "rawValue": 5.021999835968018,
         "change": -1.06,
         "prevClose": 5.076000213623047
       },
