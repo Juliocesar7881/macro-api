@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-08T09:17:12.458Z",
+  "lastUpdate": "2026-12-08T23:15:38.727Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
@@ -243,10 +243,10 @@
         "iconClass": "fas fa-chart-line",
         "symbol": "%5EGSPC",
         "category": "indices",
-        "value": "7222.54",
-        "rawValue": 7222.5400390625,
-        "change": -1.02,
-        "prevClose": 7297.06982421875
+        "value": "7257.08",
+        "rawValue": 7257.080078125,
+        "change": 0.48,
+        "prevClose": 7222.5400390625
       },
       {
         "name": "NASDAQ",
@@ -255,10 +255,10 @@
         "iconClass": "fas fa-microchip",
         "symbol": "%5EIXIC",
         "category": "indices",
-        "value": "23826.04",
-        "rawValue": 23826.0390625,
-        "change": -1.49,
-        "prevClose": 24186.779296875
+        "value": "24026.11",
+        "rawValue": 24026.10546875,
+        "change": 0.84,
+        "prevClose": 23826.0390625
       },
       {
         "name": "Dow Jones",
@@ -267,10 +267,10 @@
         "iconClass": "fas fa-industry",
         "symbol": "%5EDJI",
         "category": "indices",
-        "value": "50420.61",
-        "rawValue": 50420.609375,
-        "change": -0.67,
-        "prevClose": 50760.7890625
+        "value": "50738.80",
+        "rawValue": 50738.80078125,
+        "change": 0.63,
+        "prevClose": 50420.609375
       },
       {
         "name": "DXY",
@@ -279,9 +279,9 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "104.82",
-        "rawValue": 104.81800079345703,
-        "change": 0.17,
+        "value": "104.75",
+        "rawValue": 104.75299835205078,
+        "change": 0.11,
         "prevClose": 104.63999938964844
       },
       {
@@ -291,9 +291,9 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0852",
-        "rawValue": 1.0851871967315674,
-        "change": 0.28,
+        "value": "1.0867",
+        "rawValue": 1.08672034740448,
+        "change": 0.42,
         "prevClose": 1.0821573734283447
       },
       {
@@ -303,9 +303,9 @@
         "iconClass": "fas fa-bolt",
         "symbol": "%5EVIX",
         "category": "volatility",
-        "value": "22.12",
-        "rawValue": 22.1200008392334,
-        "change": -4.9,
+        "value": "21.83",
+        "rawValue": 21.829999923706055,
+        "change": -6.15,
         "prevClose": 23.260000228881836
       },
       {
@@ -315,9 +315,9 @@
         "iconClass": "fas fa-coins",
         "symbol": "GC=F",
         "category": "commodities",
-        "value": "$3801.90",
-        "rawValue": 3801.89990234375,
-        "change": 0.45,
+        "value": "$3778.10",
+        "rawValue": 3778.10009765625,
+        "change": -0.18,
         "prevClose": 3784.800048828125
       },
       {
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$45.94",
-        "rawValue": 45.939998626708984,
-        "change": 2.93,
+        "value": "$45.17",
+        "rawValue": 45.17499923706055,
+        "change": 1.21,
         "prevClose": 44.63399887084961
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.63",
-        "rawValue": 5.631499767303467,
-        "change": 2.97,
+        "value": "$5.57",
+        "rawValue": 5.573999881744385,
+        "change": 1.92,
         "prevClose": 5.468999862670898
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1350.20",
-        "rawValue": 1350.199951171875,
-        "change": 0.39,
+        "value": "$1328.20",
+        "rawValue": 1328.199951171875,
+        "change": -1.25,
         "prevClose": 1345
       },
       {
@@ -363,9 +363,9 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$81.80",
-        "rawValue": 81.80000305175781,
-        "change": 0.26,
+        "value": "$82.19",
+        "rawValue": 82.19000244140625,
+        "change": 0.74,
         "prevClose": 81.58999633789062
       },
       {
@@ -376,8 +376,8 @@
         "symbol": "NG=F",
         "category": "energy",
         "value": "$3.60",
-        "rawValue": 3.5980000495910645,
-        "change": 3.48,
+        "rawValue": 3.5959999561309814,
+        "change": 3.42,
         "prevClose": 3.4769999980926514
       },
       {
@@ -389,8 +389,8 @@
         "category": "bonds",
         "value": "5.004%",
         "rawValue": 5.004000186920166,
-        "change": -0.36,
-        "prevClose": 5.021999835968018
+        "change": 0,
+        "prevClose": 5.004000186920166
       },
       {
         "name": "Treasury 30Y",
@@ -399,10 +399,10 @@
         "iconClass": "fas fa-landmark",
         "symbol": "%5ETYX",
         "category": "bonds",
-        "value": "5.366%",
-        "rawValue": 5.366000175476074,
-        "change": -0.22,
-        "prevClose": 5.377999782562256
+        "value": "5.367%",
+        "rawValue": 5.366999626159668,
+        "change": 0.02,
+        "prevClose": 5.366000175476074
       },
       {
         "name": "MicroStrategy",
@@ -411,10 +411,10 @@
         "iconClass": "fas fa-building",
         "symbol": "MSTR",
         "category": "stocks",
-        "value": "$65.07",
-        "rawValue": 65.06999969482422,
-        "change": 1.04,
-        "prevClose": 64.4000015258789
+        "value": "$64.40",
+        "rawValue": 64.4000015258789,
+        "change": -1.03,
+        "prevClose": 65.06999969482422
       },
       {
         "name": "Coinbase",
@@ -423,10 +423,10 @@
         "iconClass": "fas fa-exchange-alt",
         "symbol": "COIN",
         "category": "stocks",
-        "value": "$98.55",
-        "rawValue": 98.55000305175781,
-        "change": 7.92,
-        "prevClose": 91.31999969482422
+        "value": "$98.67",
+        "rawValue": 98.66999816894531,
+        "change": 0.12,
+        "prevClose": 98.55000305175781
       }
     ],
     "source": "Yahoo Finance"
