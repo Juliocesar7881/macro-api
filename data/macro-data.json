@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11T05:28:59.878Z",
+  "lastUpdate": "2026-12-11T13:03:46.859Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
@@ -279,9 +279,9 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "105.61",
-        "rawValue": 105.60800170898438,
-        "change": -0.06,
+        "value": "105.14",
+        "rawValue": 105.13899993896484,
+        "change": -0.5,
         "prevClose": 105.66999816894531
       },
       {
@@ -291,9 +291,9 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0777",
-        "rawValue": 1.077702283859253,
-        "change": -1.06,
+        "value": "1.0828",
+        "rawValue": 1.0828369855880737,
+        "change": -0.58,
         "prevClose": 1.0892059803009033
       },
       {
@@ -303,10 +303,10 @@
         "iconClass": "fas fa-bolt",
         "symbol": "%5EVIX",
         "category": "volatility",
-        "value": "26.23",
-        "rawValue": 26.229999542236328,
-        "change": 26.53,
-        "prevClose": 20.729999542236328
+        "value": "25.75",
+        "rawValue": 25.75,
+        "change": -1.83,
+        "prevClose": 26.229999542236328
       },
       {
         "name": "Ouro",
@@ -315,9 +315,9 @@
         "iconClass": "fas fa-coins",
         "symbol": "GC=F",
         "category": "commodities",
-        "value": "$3677.00",
-        "rawValue": 3677,
-        "change": -1.84,
+        "value": "$3742.00",
+        "rawValue": 3742,
+        "change": -0.1,
         "prevClose": 3745.800048828125
       },
       {
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$42.88",
-        "rawValue": 42.8849983215332,
-        "change": -2.32,
+        "value": "$44.01",
+        "rawValue": 44.01499938964844,
+        "change": 0.26,
         "prevClose": 43.90299987792969
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.49",
-        "rawValue": 5.48799991607666,
-        "change": 0.24,
+        "value": "$5.52",
+        "rawValue": 5.520999908447266,
+        "change": 0.84,
         "prevClose": 5.474999904632568
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1269.10",
-        "rawValue": 1269.0999755859375,
-        "change": -2.62,
+        "value": "$1298.60",
+        "rawValue": 1298.5999755859375,
+        "change": -0.35,
         "prevClose": 1303.199951171875
       },
       {
@@ -363,9 +363,9 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$79.62",
-        "rawValue": 79.62000274658203,
-        "change": -2.8,
+        "value": "$77.78",
+        "rawValue": 77.77999877929688,
+        "change": -5.04,
         "prevClose": 81.91000366210938
       },
       {
@@ -375,9 +375,9 @@
         "iconClass": "fas fa-fire",
         "symbol": "NG=F",
         "category": "energy",
-        "value": "$4.03",
-        "rawValue": 4.0269999504089355,
-        "change": 1.33,
+        "value": "$3.99",
+        "rawValue": 3.993000030517578,
+        "change": 0.48,
         "prevClose": 3.9739999771118164
       },
       {
