@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-12T05:23:03.713Z",
+  "lastUpdate": "2026-12-12T12:58:34.348Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
@@ -388,7 +388,7 @@
         "symbol": "%5ETNX",
         "category": "bonds",
         "value": "4.883%",
-        "rawValue": 4.883000373840332,
+        "rawValue": 4.882999897003174,
         "change": -0.93,
         "prevClose": 4.928999900817871
       },
@@ -400,7 +400,7 @@
         "symbol": "%5ETYX",
         "category": "bonds",
         "value": "5.267%",
-        "rawValue": 5.2669997215271,
+        "rawValue": 5.267000198364258,
         "change": -0.68,
         "prevClose": 5.302999973297119
       },
