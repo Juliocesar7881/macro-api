@@ -1,23 +1,23 @@
 {
-  "lastUpdate": "2026-12-12T13:12:42.824Z",
+  "lastUpdate": "2026-12-13T05:25:42.543Z",
   "nextMeetings": [
     {
       "date": "2026-12-16",
       "label": "15-16 Dez 2026",
       "time": "16:00",
-      "daysUntil": 4
+      "daysUntil": 3
     },
     {
       "date": "2027-01-27",
       "label": "26-27 Jan 2027",
       "time": "16:00",
-      "daysUntil": 46
+      "daysUntil": 45
     },
     {
       "date": "2027-03-17",
       "label": "16-17 Mar 2027",
       "time": "16:00",
-      "daysUntil": 95
+      "daysUntil": 94
     }
   ],
   "fedRate": {
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$43.29",
-        "rawValue": 43.29199981689453,
-        "change": -1.39,
+        "value": "$43.68",
+        "rawValue": 43.68199920654297,
+        "change": -0.5,
         "prevClose": 43.90299987792969
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.39",
-        "rawValue": 5.388999938964844,
-        "change": -1.57,
+        "value": "$5.46",
+        "rawValue": 5.464000225067139,
+        "change": -0.2,
         "prevClose": 5.474999904632568
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1288.20",
-        "rawValue": 1288.199951171875,
-        "change": -1.15,
+        "value": "$1287.70",
+        "rawValue": 1287.699951171875,
+        "change": -1.19,
         "prevClose": 1303.199951171875
       },
       {
