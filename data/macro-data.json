@@ -1,23 +1,23 @@
 {
-  "lastUpdate": "2026-12-17T21:52:27.096Z",
+  "lastUpdate": "2026-12-18T01:16:28.478Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
       "label": "26-27 Jan 2027",
       "time": "16:00",
-      "daysUntil": 41
+      "daysUntil": 40
     },
     {
       "date": "2027-03-17",
       "label": "16-17 Mar 2027",
       "time": "16:00",
-      "daysUntil": 90
+      "daysUntil": 89
     },
     {
       "date": "2027-05-05",
       "label": "4-5 Mai 2027",
       "time": "16:00",
-      "daysUntil": 139
+      "daysUntil": 138
     }
   ],
   "fedRate": {
@@ -279,9 +279,9 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "106.07",
-        "rawValue": 106.06900024414062,
-        "change": -0.52,
+        "value": "105.95",
+        "rawValue": 105.9540023803711,
+        "change": -0.62,
         "prevClose": 106.62000274658203
       },
       {
@@ -291,10 +291,10 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0727",
-        "rawValue": 1.0727311372756958,
-        "change": -0.3,
-        "prevClose": 1.0759629011154175
+        "value": "1.0740",
+        "rawValue": 1.0739984512329102,
+        "change": 0.64,
+        "prevClose": 1.0671675205230713
       },
       {
         "name": "VIX",
@@ -315,9 +315,9 @@
         "iconClass": "fas fa-coins",
         "symbol": "GC=F",
         "category": "commodities",
-        "value": "$3713.00",
-        "rawValue": 3713,
-        "change": 2.04,
+        "value": "$3715.80",
+        "rawValue": 3715.800048828125,
+        "change": 2.12,
         "prevClose": 3638.800048828125
       },
       {
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$43.58",
-        "rawValue": 43.58000183105469,
-        "change": 5.31,
+        "value": "$43.33",
+        "rawValue": 43.334999084472656,
+        "change": 4.72,
         "prevClose": 41.38100051879883
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.48",
-        "rawValue": 5.482999801635742,
-        "change": 4.99,
+        "value": "$5.47",
+        "rawValue": 5.4664998054504395,
+        "change": 4.67,
         "prevClose": 5.222499847412109
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1313.60",
-        "rawValue": 1313.5999755859375,
-        "change": 4.35,
+        "value": "$1303.70",
+        "rawValue": 1303.699951171875,
+        "change": 3.57,
         "prevClose": 1258.800048828125
       },
       {
@@ -363,9 +363,9 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$80.61",
-        "rawValue": 80.61000061035156,
-        "change": 2.9,
+        "value": "$80.44",
+        "rawValue": 80.44000244140625,
+        "change": 2.68,
         "prevClose": 78.33999633789062
       },
       {
@@ -376,8 +376,8 @@
         "symbol": "NG=F",
         "category": "energy",
         "value": "$3.63",
-        "rawValue": 3.634000062942505,
-        "change": -6.75,
+        "rawValue": 3.63100004196167,
+        "change": -6.83,
         "prevClose": 3.8970000743865967
       },
       {
@@ -411,10 +411,10 @@
         "iconClass": "fas fa-building",
         "symbol": "MSTR",
         "category": "stocks",
-        "value": "$58.80",
-        "rawValue": 58.79999923706055,
-        "change": 9.64,
-        "prevClose": 53.630001068115234
+        "value": "$53.63",
+        "rawValue": 53.630001068115234,
+        "change": -5.51,
+        "prevClose": 56.7599983215332
       },
       {
         "name": "Coinbase",
@@ -423,10 +423,10 @@
         "iconClass": "fas fa-exchange-alt",
         "symbol": "COIN",
         "category": "stocks",
-        "value": "$92.87",
-        "rawValue": 92.87000274658203,
-        "change": 7.28,
-        "prevClose": 86.56999969482422
+        "value": "$86.57",
+        "rawValue": 86.56999969482422,
+        "change": -4.13,
+        "prevClose": 90.30000305175781
       }
     ],
     "source": "Yahoo Finance"
