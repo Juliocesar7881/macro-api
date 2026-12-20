@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20T19:41:48.933Z",
+  "lastUpdate": "2026-12-20T22:57:11.304Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
@@ -279,10 +279,10 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "106.29",
-        "rawValue": 106.29000091552734,
-        "change": 0.23,
-        "prevClose": 106.05000305175781
+        "value": "106.44",
+        "rawValue": 106.44100189208984,
+        "change": 0.14,
+        "prevClose": 106.29000091552734
       },
       {
         "name": "EUR/USD",
@@ -291,9 +291,9 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0669",
-        "rawValue": 1.066894292831421,
-        "change": -0.58,
+        "value": "1.0677",
+        "rawValue": 1.0676915645599365,
+        "change": -0.5,
         "prevClose": 1.0730650424957275
       },
       {
