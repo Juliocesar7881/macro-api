@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20T02:51:26.588Z",
+  "lastUpdate": "2026-12-20T09:49:24.771Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$42.75",
-        "rawValue": 42.74599838256836,
-        "change": -1.33,
+        "value": "$43.14",
+        "rawValue": 43.138999938964844,
+        "change": -0.42,
         "prevClose": 43.321998596191406
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.38",
-        "rawValue": 5.382999897003174,
-        "change": -0.53,
+        "value": "$5.45",
+        "rawValue": 5.449999809265137,
+        "change": 0.71,
         "prevClose": 5.411499977111816
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1321.10",
-        "rawValue": 1321.0999755859375,
-        "change": 0.1,
+        "value": "$1320.60",
+        "rawValue": 1320.5999755859375,
+        "change": 0.06,
         "prevClose": 1319.800048828125
       },
       {
@@ -363,9 +363,9 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$81.25",
-        "rawValue": 81.25,
-        "change": -0.32,
+        "value": "$80.69",
+        "rawValue": 80.69000244140625,
+        "change": -1.01,
         "prevClose": 81.51000213623047
       },
       {
