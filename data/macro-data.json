@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-25T18:27:25.150Z",
+  "lastUpdate": "2026-12-25T23:09:06.542Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
@@ -291,9 +291,9 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0716",
-        "rawValue": 1.0715816020965576,
-        "change": 0.39,
+        "value": "1.0704",
+        "rawValue": 1.0704345703125,
+        "change": 0.28,
         "prevClose": 1.067463755607605
       },
       {
