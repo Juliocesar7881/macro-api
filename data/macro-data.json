@@ -1,23 +1,23 @@
 {
-  "lastUpdate": "2026-12-25T23:09:06.542Z",
+  "lastUpdate": "2026-12-26T03:15:15.139Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
       "label": "26-27 Jan 2027",
       "time": "16:00",
-      "daysUntil": 33
+      "daysUntil": 32
     },
     {
       "date": "2027-03-17",
       "label": "16-17 Mar 2027",
       "time": "16:00",
-      "daysUntil": 82
+      "daysUntil": 81
     },
     {
       "date": "2027-05-05",
       "label": "4-5 Mai 2027",
       "time": "16:00",
-      "daysUntil": 131
+      "daysUntil": 130
     }
   ],
   "fedRate": {
@@ -291,10 +291,10 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0704",
-        "rawValue": 1.0704345703125,
-        "change": 0.28,
-        "prevClose": 1.067463755607605
+        "value": "1.0675",
+        "rawValue": 1.067463755607605,
+        "change": -0.26,
+        "prevClose": 1.070297122001648
       },
       {
         "name": "VIX",
