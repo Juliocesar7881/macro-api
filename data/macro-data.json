@@ -1,23 +1,23 @@
 {
-  "lastUpdate": "2026-12-26T21:13:13.429Z",
+  "lastUpdate": "2026-12-27T01:05:42.621Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
       "label": "26-27 Jan 2027",
       "time": "16:00",
-      "daysUntil": 32
+      "daysUntil": 31
     },
     {
       "date": "2027-03-17",
       "label": "16-17 Mar 2027",
       "time": "16:00",
-      "daysUntil": 81
+      "daysUntil": 80
     },
     {
       "date": "2027-05-05",
       "label": "4-5 Mai 2027",
       "time": "16:00",
-      "daysUntil": 130
+      "daysUntil": 129
     }
   ],
   "fedRate": {
