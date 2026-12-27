@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-27T01:05:42.621Z",
+  "lastUpdate": "2026-12-27T07:57:51.547Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
@@ -315,9 +315,9 @@
         "iconClass": "fas fa-coins",
         "symbol": "GC=F",
         "category": "commodities",
-        "value": "$3646.70",
-        "rawValue": 3646.699951171875,
-        "change": 0.78,
+        "value": "$3651.50",
+        "rawValue": 3651.5,
+        "change": 0.91,
         "prevClose": 3618.60009765625
       },
       {
@@ -327,9 +327,9 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$42.42",
-        "rawValue": 42.42399978637695,
-        "change": 2.32,
+        "value": "$42.81",
+        "rawValue": 42.810001373291016,
+        "change": 3.25,
         "prevClose": 41.46099853515625
       },
       {
@@ -339,9 +339,9 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.45",
-        "rawValue": 5.454999923706055,
-        "change": 0.81,
+        "value": "$5.51",
+        "rawValue": 5.512499809265137,
+        "change": 1.88,
         "prevClose": 5.410999774932861
       },
       {
@@ -351,9 +351,9 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1378.90",
-        "rawValue": 1378.9000244140625,
-        "change": 2.6,
+        "value": "$1377.60",
+        "rawValue": 1377.5999755859375,
+        "change": 2.51,
         "prevClose": 1343.9000244140625
       },
       {
@@ -363,9 +363,9 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$80.93",
-        "rawValue": 80.93000030517578,
-        "change": -0.44,
+        "value": "$80.63",
+        "rawValue": 80.62999725341797,
+        "change": -0.81,
         "prevClose": 81.29000091552734
       },
       {
@@ -375,9 +375,9 @@
         "iconClass": "fas fa-fire",
         "symbol": "NG=F",
         "category": "energy",
-        "value": "$3.44",
-        "rawValue": 3.444000005722046,
-        "change": -2.79,
+        "value": "$3.13",
+        "rawValue": 3.125999927520752,
+        "change": -11.77,
         "prevClose": 3.5429999828338623
       },
       {
