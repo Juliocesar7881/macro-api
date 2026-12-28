@@ -1,23 +1,23 @@
 {
-  "lastUpdate": "2026-12-27T20:16:00.771Z",
+  "lastUpdate": "2026-12-28T01:49:26.221Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
       "label": "26-27 Jan 2027",
       "time": "16:00",
-      "daysUntil": 31
+      "daysUntil": 30
     },
     {
       "date": "2027-03-17",
       "label": "16-17 Mar 2027",
       "time": "16:00",
-      "daysUntil": 80
+      "daysUntil": 79
     },
     {
       "date": "2027-05-05",
       "label": "4-5 Mai 2027",
       "time": "16:00",
-      "daysUntil": 129
+      "daysUntil": 128
     }
   ],
   "fedRate": {
@@ -279,10 +279,10 @@
         "iconClass": "fas fa-dollar-sign",
         "symbol": "DX-Y.NYB",
         "category": "forex",
-        "value": "106.06",
-        "rawValue": 106.05999755859375,
-        "change": -0.29,
-        "prevClose": 106.37000274658203
+        "value": "106.16",
+        "rawValue": 106.15699768066406,
+        "change": 0.09,
+        "prevClose": 106.05999755859375
       },
       {
         "name": "EUR/USD",
@@ -291,10 +291,10 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0675",
-        "rawValue": 1.067463755607605,
-        "change": -0.26,
-        "prevClose": 1.070297122001648
+        "value": "1.0691",
+        "rawValue": 1.0690613985061646,
+        "change": 0.15,
+        "prevClose": 1.067463755607605
       },
       {
         "name": "VIX",
@@ -315,10 +315,10 @@
         "iconClass": "fas fa-coins",
         "symbol": "GC=F",
         "category": "commodities",
-        "value": "$3651.50",
-        "rawValue": 3651.5,
-        "change": 0.91,
-        "prevClose": 3618.60009765625
+        "value": "$3634.40",
+        "rawValue": 3634.39990234375,
+        "change": -0.34,
+        "prevClose": 3646.699951171875
       },
       {
         "name": "Prata",
@@ -327,10 +327,10 @@
         "iconClass": "fas fa-ring",
         "symbol": "SI=F",
         "category": "commodities",
-        "value": "$42.81",
-        "rawValue": 42.810001373291016,
-        "change": 3.25,
-        "prevClose": 41.46099853515625
+        "value": "$42.54",
+        "rawValue": 42.54499816894531,
+        "change": 0.29,
+        "prevClose": 42.42399978637695
       },
       {
         "name": "Cobre",
@@ -339,10 +339,10 @@
         "iconClass": "fas fa-cube",
         "symbol": "HG=F",
         "category": "commodities",
-        "value": "$5.51",
-        "rawValue": 5.512499809265137,
-        "change": 1.88,
-        "prevClose": 5.410999774932861
+        "value": "$5.49",
+        "rawValue": 5.487500190734863,
+        "change": 0.6,
+        "prevClose": 5.454999923706055
       },
       {
         "name": "Platina",
@@ -351,10 +351,10 @@
         "iconClass": "fas fa-gem",
         "symbol": "PL=F",
         "category": "commodities",
-        "value": "$1377.60",
-        "rawValue": 1377.5999755859375,
-        "change": 2.51,
-        "prevClose": 1343.9000244140625
+        "value": "$1378.70",
+        "rawValue": 1378.699951171875,
+        "change": -0.01,
+        "prevClose": 1378.9000244140625
       },
       {
         "name": "Petróleo WTI",
@@ -363,10 +363,10 @@
         "iconClass": "fas fa-oil-can",
         "symbol": "CL=F",
         "category": "energy",
-        "value": "$80.63",
-        "rawValue": 80.62999725341797,
-        "change": -0.81,
-        "prevClose": 81.29000091552734
+        "value": "$80.43",
+        "rawValue": 80.43000030517578,
+        "change": -0.62,
+        "prevClose": 80.93000030517578
       },
       {
         "name": "Gás Natural",
@@ -375,10 +375,10 @@
         "iconClass": "fas fa-fire",
         "symbol": "NG=F",
         "category": "energy",
-        "value": "$3.13",
-        "rawValue": 3.125999927520752,
-        "change": -11.77,
-        "prevClose": 3.5429999828338623
+        "value": "$2.98",
+        "rawValue": 2.9769999980926514,
+        "change": -13.56,
+        "prevClose": 3.444000005722046
       },
       {
         "name": "Treasury 10Y",
