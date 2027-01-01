@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2027-01-01T01:14:40.788Z",
+  "lastUpdate": "2027-01-01T04:52:31.735Z",
   "nextMeetings": [
     {
       "date": "2027-01-27",
@@ -267,8 +267,8 @@
         "iconClass": "fas fa-industry",
         "symbol": "%5EDJI",
         "category": "indices",
-        "value": "49520.78",
-        "rawValue": 49520.78125,
+        "value": "49520.80",
+        "rawValue": 49520.80078125,
         "change": -0.88,
         "prevClose": 49962.51171875
       },
@@ -291,10 +291,10 @@
         "iconClass": "fas fa-euro-sign",
         "symbol": "EURUSD=X",
         "category": "forex",
-        "value": "1.0597",
-        "rawValue": 1.059714913368225,
-        "change": -0.3,
-        "prevClose": 1.062925100326538
+        "value": "1.0552",
+        "rawValue": 1.0551862716674805,
+        "change": -0.43,
+        "prevClose": 1.059714913368225
       },
       {
         "name": "VIX",
@@ -339,10 +339,10 @@
         "iconClass": "fas fa-building",
         "symbol": "MSTR",
         "category": "stocks",
-        "value": "$62.42",
-        "rawValue": 62.41999816894531,
-        "change": -0.3,
-        "prevClose": 62.61000061035156
+        "value": "$64.10",
+        "rawValue": 64.0999984741211,
+        "change": 2.69,
+        "prevClose": 62.41999816894531
       },
       {
         "name": "Coinbase",
@@ -351,10 +351,10 @@
         "iconClass": "fas fa-exchange-alt",
         "symbol": "COIN",
         "category": "stocks",
-        "value": "$93.30",
-        "rawValue": 93.30000305175781,
-        "change": -3.22,
-        "prevClose": 96.4000015258789
+        "value": "$94.46",
+        "rawValue": 94.45999908447266,
+        "change": 1.24,
+        "prevClose": 93.30000305175781
       }
     ],
     "source": "Yahoo Finance"
